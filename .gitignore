@@ -1,0 +1,52 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Python virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C++ compiled files
+*.o
+*.a
+*.out
+*.exe
+bgp_simulator
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test and coverage
+*.gcda
+*.gcno
+*.gcov
+.coverage
+htmlcov/
+
+# Benchmark data files
+bench/
+data/
+
+
+# Root data files
+ribs.csv
+data/*.txt

@@ -1,0 +1,31 @@
+[tool.pytest.ini_options]
+# Pytest configuration for BGP Simulator tests
+
+# Test discovery patterns
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+
+# Output options
+addopts = [
+    "-v",                    # Verbose output
+    "--tb=short",            # Shorter traceback format
+    "--strict-markers",      # Raise error on unknown markers
+    "--color=yes",           # Colored output
+]
+
+# Test timeout (in seconds)
+timeout = 120
+
+# Markers for organizing tests
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+    "unit: marks tests as unit tests",
+]
+
+# Logging
+log_cli = true
+log_cli_level = "INFO"
+log_cli_format = "%(asctime)s [%(levelname)8s] %(message)s"
+log_cli_date_format = "%Y-%m-%d %H:%M:%S"
